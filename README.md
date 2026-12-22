@@ -51,10 +51,14 @@ A real-time stats overlay for World of Warcraft, published on CurseForge. It sho
 - Migrates saved user data safely from one version to the next
 
 ### [GFoA Guild Sync](https://github.com/Harl3yVT/gfoa-guildsync) · open-source contributor
+<img src="assets/gfoa.gif" width="760" alt="Guild leaderboard illustrated demo: sorting the Overall tab, a player climbing the World PvP board, then the Gold ranking">
+
 I contribute to another developer's project through reviewed pull requests. **8 pull requests merged**, including:
 - A new **leaderboard tab** comparing members on several stats ([#15](https://github.com/Harl3yVT/gfoa-guildsync/pull/15), [#19](https://github.com/Harl3yVT/gfoa-guildsync/pull/19), [#20](https://github.com/Harl3yVT/gfoa-guildsync/pull/20), [#27](https://github.com/Harl3yVT/gfoa-guildsync/pull/27))
 - A **kill board** with filtering rules ([#13](https://github.com/Harl3yVT/gfoa-guildsync/pull/13)), and a bug fix for a counter stuck at zero ([#22](https://github.com/Harl3yVT/gfoa-guildsync/pull/22))
 - Smaller UI improvements ([#12](https://github.com/Harl3yVT/gfoa-guildsync/pull/12), [#14](https://github.com/Harl3yVT/gfoa-guildsync/pull/14))
+
+<sub>(The demo is illustrated from the addon's layout, with made-up players.)</sub>
 
 → [All my pull requests](https://github.com/Harl3yVT/gfoa-guildsync/pulls?q=author%3ASepiHub)
 
