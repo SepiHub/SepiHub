@@ -4,11 +4,13 @@ I build practical software that people use every day: a cross-platform app with 
 
 💼 **5 years of professional experience** as a programmer-analyst and IT analyst (2020–2025): C#/.NET applications, SQL databases and business process automation.
 
-**What I work with:** Dart & Flutter (Windows, Android) · JavaScript, HTML & CSS · Lua · Git & GitHub (pull requests, code review, releases) · Windows APIs · HTTPS & networking · automated testing · AI-assisted development (Claude Code)
+**What I work with:** Dart & Flutter (Windows, Android) · JavaScript, HTML & CSS · Python & SQLite · Lua · Git & GitHub (pull requests, code review, releases) · Windows APIs · HTTPS & networking · automated testing · AI-assisted development (Claude Code)
 
 ## Featured project
 
 ### [PocketDrive](https://github.com/SepiHub/PocketDrive) · Flutter app for Windows + Android · [latest release](https://github.com/SepiHub/PocketDrive/releases/latest)
+<img src="assets/pocketdrive.gif" width="760" alt="PocketDrive demo: opening a PC folder on the phone, swiping through photos, then uploading six pictures">
+
 Turns a folder on your Windows PC into extra storage for your Android phone over home Wi-Fi. You can browse, view photos, stream videos, upload, move and delete, with no cloud account and nothing leaving your home network.
 
 - **Secure by design:** all traffic is encrypted with HTTPS. The phone pairs by scanning a QR code that carries the PC's certificate fingerprint, so it trusts only that PC. Each paired device gets its own key (stored only as a hash), checked on every request, and the server blocks any attempt to reach files outside the shared folder.
@@ -20,7 +22,20 @@ Turns a folder on your Windows PC into extra storage for your Android phone over
 
 ## More projects
 
+### [StreamChatters](https://github.com/SepiHub/StreamChatters) · data website · [live site](https://sepihub.github.io/StreamChatters/)
+<img src="assets/streamchatters.gif" width="760" alt="StreamChatters demo: sorting through the stats table, hovering channels on the scatter chart, then opening one channel to see its history">
+
+Compares how active a Twitch streamer's chat is with how many people are watching, for any dates you pick. It covers 316 VRChat channels, almost 32,000 streams and over 70 million chat messages.
+- A Python script gathers public viewer and chat data, removes bots, and builds a SQLite database
+- The whole database runs in the visitor's browser (SQLite compiled to WebAssembly), so there's no server to run or pay for
+- Each channel is compared with a trend line for its size, and numbers far from normal are shaded with an explanation
+- Sortable table, interactive chart, and a page per channel with its history
+
+<sub>Channel names are replaced in the recording. An unusual number is a reason to look closer, not proof of anything.</sub>
+
 ### [GuildWrapped](https://github.com/SepiHub/GuildWrapped) · website · [live site](https://sepihub.github.io/GuildWrapped/)
+<img src="assets/guildwrapped.gif" width="720" alt="GuildWrapped demo: picking a member card and playing their year as a series of story slides">
+
 A "Spotify Wrapped"-style yearly recap for an online gaming community. Each member gets a card that plays their year as a slide-by-slide story.
 - Turns raw activity data into story slides and skips any slide that has no data
 - Members submit their data by pasting a code. The site validates it with a CRC32 checksum and decodes it, so nobody needs a GitHub account.
@@ -28,14 +43,16 @@ A "Spotify Wrapped"-style yearly recap for an online gaming community. Each memb
 - Plain HTML, CSS and JavaScript with no framework, hosted on GitHub Pages
 
 ### [GatherMaxing](https://github.com/SepiHub/GatherMaxing) · published plugin
-A real-time stats overlay for World of Warcraft, published on CurseForge. It shows what each action is worth as it happens, and keeps session history with gold per hour.
+<img src="assets/gathermaxing.gif" width="760" alt="GatherMaxing illustrated demo: loot values floating up, tooltips, the skill book and the trainer map">
+
+A real-time stats overlay for World of Warcraft, published on CurseForge. It shows what each action is worth as it happens, and keeps session history with gold per hour. <sub>(The demo above is illustrated, not in-game footage.)</sub>
 - Live prices read from another plugin's public API, with a fallback when it's missing
 - Sortable history tables, plus a per-session breakdown that saves each price at the time it was earned
 - Migrates saved user data safely from one version to the next
 
 ### [GFoA Guild Sync](https://github.com/Harl3yVT/gfoa-guildsync) · open-source contributor
-I contribute to another developer's project through reviewed pull requests. **7 pull requests merged**, including:
-- A new **leaderboard tab** comparing members on several stats ([#15](https://github.com/Harl3yVT/gfoa-guildsync/pull/15), [#19](https://github.com/Harl3yVT/gfoa-guildsync/pull/19), [#20](https://github.com/Harl3yVT/gfoa-guildsync/pull/20))
+I contribute to another developer's project through reviewed pull requests. **8 pull requests merged**, including:
+- A new **leaderboard tab** comparing members on several stats ([#15](https://github.com/Harl3yVT/gfoa-guildsync/pull/15), [#19](https://github.com/Harl3yVT/gfoa-guildsync/pull/19), [#20](https://github.com/Harl3yVT/gfoa-guildsync/pull/20), [#27](https://github.com/Harl3yVT/gfoa-guildsync/pull/27))
 - A **kill board** with filtering rules ([#13](https://github.com/Harl3yVT/gfoa-guildsync/pull/13)), and a bug fix for a counter stuck at zero ([#22](https://github.com/Harl3yVT/gfoa-guildsync/pull/22))
 - Smaller UI improvements ([#12](https://github.com/Harl3yVT/gfoa-guildsync/pull/12), [#14](https://github.com/Harl3yVT/gfoa-guildsync/pull/14))
 
