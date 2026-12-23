@@ -23,7 +23,7 @@ Turns a folder on your Windows PC into extra storage for your Android phone over
 ## More projects
 
 ### [Quebec Job Tracker](https://github.com/SepiHub/quebec-job-tracker) · data project + website · [live site](https://sepihub.github.io/quebec-job-tracker/)
-<img src="assets/jobtracker.gif" width="760" alt="Quebec Job Tracker demo: adding a CV, seeing the best fields ranked, opening the matching jobs, marking one as applied, then switching to light mode">
+<img src="assets/jobtracker.gif" width="760" alt="Quebec Job Tracker demo: adding a CV that fills in the town, seeing new jobs picked for it, opening the best field, marking a job as applied, then switching to light mode">
 
 Finds current jobs in Quebec and ranks them by how well they match your CV, across 12 fields from programming to health care.
 - **Private by design:** the CV (PDF, Word or text) is read inside the browser and never uploaded. A content security policy stops the page from contacting any other site.
