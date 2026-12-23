@@ -22,6 +22,18 @@ Turns a folder on your Windows PC into extra storage for your Android phone over
 
 ## More projects
 
+### [Quebec Job Tracker](https://github.com/SepiHub/quebec-job-tracker) · data project + website · [live site](https://sepihub.github.io/quebec-job-tracker/)
+<img src="assets/jobtracker.gif" width="760" alt="Quebec Job Tracker demo: adding a CV, seeing the best fields ranked, opening the matching jobs, marking one as applied, then switching to light mode">
+
+Finds current jobs in Quebec and ranks them by how well they match your CV, across 12 fields from programming to health care.
+- **Private by design:** the CV (PDF, Word or text) is read inside the browser and never uploaded. A content security policy stops the page from contacting any other site.
+- **Explains every match:** a match % and odds for each job, with the skills you have, the ones you're missing, and why the odds dropped
+- **Data pipeline:** a Python collector reads Canada's Job Bank at the pace the site asks for, saves the ads to SQLite, and filters out mass-posted copies. GitHub Actions is set up to update it daily.
+- **SQL analysis:** cleaned a year of Quebec tech postings, where 5,038 ads came down to 1,851 real ones once mass-posted ads, reposts and copies were removed
+- Automated tests cover the data cleaning, the matching and the website itself
+
+<sub>The recording uses a made-up CV. The odds are a rule of thumb, not a real probability.</sub>
+
 ### [StreamChatters](https://github.com/SepiHub/StreamChatters) · data website · [live site](https://sepihub.github.io/StreamChatters/)
 <img src="assets/streamchatters.gif" width="760" alt="StreamChatters demo: sorting through the stats table, hovering channels on the scatter chart, then opening one channel to see its history">
 
